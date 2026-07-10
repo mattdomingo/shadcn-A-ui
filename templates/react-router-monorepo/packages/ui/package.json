@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4",
-    "@turbo/gen": "^2.9.15",
+    "@turbo/gen": "^2.10.4",
     "@types/node": "^22",
     "@types/react": "^19",
     "@types/react-dom": "^19",
